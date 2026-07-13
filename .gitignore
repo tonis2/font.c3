@@ -53,3 +53,6 @@ dkms.conf
 
 # debug information files
 *.dwo
+
+# C3 build output
+build/

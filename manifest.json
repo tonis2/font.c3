@@ -1,0 +1,24 @@
+{
+  "provides" : "font",
+  "dependencies": [],
+  "sources": [
+    "src/**"
+  ],
+  "targets" : {
+    "macos-x64" : {
+      "linked-libraries" : []
+    },
+    "macos-aarch64" : {
+      "linked-libraries" : []
+    },
+    "linux-x64" : {
+      "linked-libraries" : []
+    },
+    "linux-aarch64" : {
+      "linked-libraries" : []
+    },
+    "windows-x64" : {
+      "linked-libraries" : []
+    }
+  }
+}

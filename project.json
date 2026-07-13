@@ -1,0 +1,21 @@
+{
+  // Language version of C3.
+  "langrev": "1",
+  "warnings": [ "no-unused" ],
+  "dependency-search-paths": [ "src" ],
+  "dependencies": [],
+  "authors": [ "Tonis" ],
+  "version": "0.1.0",
+  "sources": [ "src/**" ],
+  "test-sources": [ "test/**" ],
+  "build-dir": "build",
+  "output": "build",
+  "script-dir": "./",
+  "targets": {
+    "font": {
+      "type": "static-lib"
+    }
+  },
+  "cpu": "generic",
+  "opt": "O0"
+}
