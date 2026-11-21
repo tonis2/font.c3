@@ -5,6 +5,7 @@
     "src/**"
   ],
   "targets" : {
+    "android-aarch64": {},
     "macos-x64" : {
       "linked-libraries" : []
     },
